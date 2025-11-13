@@ -12,7 +12,22 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Ap_listar">
         <activity
-            android:name=".AddRolActivity"
+            android:name=".GestionProductorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GestionMaquinariaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GestionPrestamoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GestionPagoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GestionMantenimientoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GestionReservaActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
